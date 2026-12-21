@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "adbhost": "^0.0.2"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "primevideotb-frame-remote",
+  "appName": "PrimeVideoTB Remote",
+  "version": "1.1.0",
+  "description": "Prime Video with directional Samsung TV remote navigation",
+  "packageType": "mods",
+  "websiteURL": "https://www.primevideo.com",
+  "main": "scripts/userScript.js",
+  "author": "Ygreck and contributors (modified for Samsung Frame)",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious"
+  ],
+  "license": "GPL-3.0-only",
+  "evaluateScriptOnDocumentStart": true
+}
