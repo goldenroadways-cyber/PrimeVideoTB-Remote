@@ -1,4 +1,8 @@
 const {JSDOM}=require('jsdom'),fs=require('fs'),assert=require('node:assert/strict');
+const manifest=JSON.parse(fs.readFileSync('PrimeVideoTB-Remote/package.json','utf8'));
+assert.equal(manifest.websiteURL,'https://www.primevideo.com');
+assert.ok(!manifest.evaluateScriptOnDocumentStart,'TizenBrew must navigate directly when OK is pressed');
+console.log('PASS direct TizenBrew launch configuration');
 const dom=new JSDOM('<body><button id="home">Home</button><input id="q"><a href="#a" id="a">A</a><button disabled id="bad">bad</button><button id="b">B</button><button id="c">C</button><button id="d">D</button></body>',{url:'https://www.primevideo.com/',pretendToBeVisual:true,runScripts:'outside-only'});
 const w=dom.window,d=w.document,by=id=>d.getElementById(id);
 const pos={home:[15,10],q:[260,10],a:[15,140],bad:[140,140],b:[260,140],c:[15,290],d:[260,290],ok:[300,100],modal:[200,90],v:[0,0]};

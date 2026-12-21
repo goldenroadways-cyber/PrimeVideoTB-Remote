@@ -3,7 +3,7 @@ const dir='PrimeVideoTB-Remote/';
 fs.mkdirSync(dir+'scripts',{recursive:true});
 const meta=require('./upstream/package.json');
 delete meta.repository;
-Object.assign(meta,{name:'primevideotb-frame-remote',version:'1.1.0',appName:'PrimeVideoTB Remote',description:'Prime Video with directional Samsung TV remote navigation',author:'Ygreck and contributors (modified for Samsung Frame)', evaluateScriptOnDocumentStart:true});
+Object.assign(meta,{name:'primevideotb-frame-remote',version:'1.1.1',appName:'PrimeVideoTB Remote',description:'Prime Video with directional Samsung TV remote navigation',author:'Ygreck and contributors (modified for Samsung Frame)'});
 fs.writeFileSync(dir+'package.json',JSON.stringify(meta,null,2)+'\n');
 fs.copyFileSync('upstream/LICENSE',dir+'LICENSE');
 const read=f=>fs.readFileSync(f,'utf8');
